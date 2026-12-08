@@ -2,7 +2,7 @@
 $host = 'sql211.infinityfree.com';
 $banco = 'if0_43593008_agenda';
 $usuario = 'if0_43593008';
-$senha = 'italo2027';
+$senha = 'SUA-SENHA-AQUI';
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$banco;charset=utf8", $usuario, $senha);
