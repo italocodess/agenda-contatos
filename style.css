@@ -1,0 +1,189 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.hidden, .oculto, .escondido, .hide, .d-none {
+    display: none !important;
+}
+
+body {
+    background: linear-gradient(135deg, #090d16 0%, #0f172a 100%);
+    color: #f1f5f9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 16px;
+}
+
+.container {
+    background: #1e293b;
+    width: 100%;
+    max-width: 720px;
+    padding: 32px;
+    border-radius: 16px;
+    border: 1px solid #334155;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.45);
+}
+
+h1, h2 {
+    color: #f8fafc;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+p {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+header, .header, .topo, .cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid #334155;
+}
+
+header p, .header p, .topo p, .cabecalho p {
+    margin-bottom: 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+input {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1.5px solid #334155;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #f8fafc;
+    background-color: #0f172a;
+    margin-bottom: 10px;
+    transition: all 0.2s ease;
+}
+
+form input {
+    margin-bottom: 0;
+}
+
+input::placeholder {
+    color: #64748b;
+}
+
+input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+}
+
+input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 30px #0f172a inset !important;
+    -webkit-text-fill-color: #f8fafc !important;
+}
+
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    color: #ffffff;
+    background-color: #2563eb;
+    margin-right: 6px;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    filter: brightness(1.12);
+}
+
+#btn-cadastrar, #btn-cancelar, .btn-secondary {
+    background-color: #334155;
+    color: #e2e8f0;
+}
+
+#btn-sair, .btn-danger, .btn-excluir {
+    background-color: #dc2626;
+    color: #ffffff;
+    margin-right: 0;
+}
+
+.btn-warning, .btn-editar {
+    background-color: #d97706;
+    color: #ffffff;
+}
+
+#erro-auth, .erro {
+    color: #f87171;
+    font-size: 13px;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+#busca {
+    margin-bottom: 18px;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #0f172a;
+    color: #94a3b8;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: left;
+    padding: 12px 14px;
+    border-bottom: 1px solid #334155;
+}
+
+td {
+    padding: 12px 14px;
+    font-size: 14px;
+    color: #e2e8f0;
+    border-bottom: 1px solid #334155;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+td button {
+    padding: 6px 12px;
+    font-size: 12px;
+    margin-right: 4px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}

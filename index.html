@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Contatos</title>
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+    <main class="container">
+        <!-- TELA DE LOGIN (FIREBASE) -->
+        <section id="tela-login" class="card">
+            <h1>Agenda de Contatos</h1>
+            <p class="subtitulo">Entre ou crie sua conta para acessar seus contatos</p>
+
+            <input type="email" id="login-email" placeholder="Seu e-mail" required>
+            <input type="password" id="login-senha" placeholder="Sua senha (mín. 6 caracteres)" required>
+
+            <div class="botoes">
+                <button id="btn-entrar" class="btn-primario">Entrar</button>
+                <button id="btn-cadastrar" class="btn-secundario">Criar Conta</button>
+            </div>
+            <p id="msg-login" class="erro"></p>
+        </section>
+
+        <!-- TELA DA AGENDA (MYSQL VIA AJAX) -->
+        <section id="tela-agenda" class="card oculto">
+            <header class="topo">
+                <div>
+                    <h1>Meus Contatos</h1>
+                    <small id="usuario-logado"></small>
+                </div>
+                <button id="btn-sair" class="btn-perigo">Sair</button>
+            </header>
+
+            <!-- Formulário de Cadastro / Edição -->
+            <form id="form-contato" class="formulario">
+                <input type="hidden" id="contato-id">
+                <input type="text" id="contato-nome" placeholder="Nome completo" required>
+                <input type="text" id="contato-telefone" placeholder="Telefone" required>
+                <input type="email" id="contato-email" placeholder="E-mail (opcional)">
+                <div class="botoes">
+                    <button type="submit" class="btn-primario" id="btn-salvar">Salvar Contato</button>
+                    <button type="button" class="btn-secundario oculto" id="btn-cancelar">Cancelar</button>
+                </div>
+            </form>
+
+            <!-- Pesquisa -->
+            <input type="text" id="campo-busca" class="busca" placeholder="Pesquisar por nome ou telefone...">
+
+            <!-- Tabela de Resultados -->
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Telefone</th>
+                        <th>E-mail</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="lista-contatos"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
